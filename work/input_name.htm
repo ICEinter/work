@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    input Name : <input type="text" id="name">
+   <button id="summit" onclick="ClickSummit('')">Summit</button>
+   <p id="output">...</p>
+    <script>
+        function ClickSummit(){
+           // alert('Parattakorn Kaewin')
+           let n = document.getElementById('name').value
+           //document.write(n)
+           document.getElementById('output').innerHTML = n
+        }
+
+        
+    </script>
+</body>
+</html>

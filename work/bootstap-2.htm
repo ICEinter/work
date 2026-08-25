@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstap</title>
+
+    <style>
+        body {
+            background-color: #000000;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100%25' height='100%25' viewBox='0 0 1600 800'%3E%3Cg fill-opacity='0.44'%3E%3Cpolygon fill='%230b0b0b' points='800 100 0 200 0 800 1600 800 1600 200'/%3E%3Cpolygon fill='%23161616' points='800 200 0 400 0 800 1600 800 1600 400'/%3E%3Cpolygon fill='%23212121' points='800 300 0 600 0 800 1600 800 1600 600'/%3E%3Cpolygon fill='%232c2c2c' points='1600 800 800 400 0 800'/%3E%3Cpolygon fill='%23373737' points='1280 800 800 500 320 800'/%3E%3Cpolygon fill='%23424242' points='533.3 800 1066.7 800 800 600'/%3E%3Cpolygon fill='%234D4D4D' points='684.1 800 914.3 800 800 700'/%3E%3C/g%3E%3C/svg%3E");
+            background-attachment: fixed;
+            background-size: cover;
+        }
+
+        .jumbotron {
+            position: relative;
+            overflow: hidden;
+
+        }
+
+        .jbt_img {
+            position: absolute;
+            z-index: 1;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .jbt_vdo {
+            position: absolute;
+            z-index: 1;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .jbt_container {
+            z-index: 1;
+            position: relative;
+        }
+    </style>
+</head>
+
+<body>
+
+
+    <div class="jumbotron bg-primary text-white">
+        <video class="jbt_vdo" src="https://cdn.pixabay.com/video/2025/05/13/278750_large.mp4" autoplay loop
+            muted></video>
+        <!-- <img class="jbt_img" src="https://i.pinimg.com/originals/b6/2b/db/b62bdb4af988fecca5ec020b8602e65e.gif" alt=""> -->
+        <div class="jbt_container container-fluid py-5">
+            <h1 class="display-5 fw-bold">Parattakorn Kaewin</h1>
+            <p class="col-md-8 fs-4">
+                Using a series of utilities, you can create this jumbotron, just like
+                the one in previous versions of Bootstrap. Check out the examples
+                below for how you can remix and restyle it to your liking.
+            </p>
+
+            </button>
+        </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Parattakorn</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Link</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            Dropdown
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled</a>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <div class="d-flex flex-wrap">
+
+
+        <div class="card mt-5  mx-auto " style="width: 40rem; ">
+            <img src="https://i.pinimg.com/originals/3f/86/8f/3f868fbdd7b33529386388e701462d6c.gif" class="card-img-top"
+                alt="..." style="width: 100%; height: 15vw; object-fit: cover;">
+            <div class="card-body">
+                <h5 class="card-title">Student Information</h5>
+                <p class="card-text text-danger fs-1 fw-bold">
+                    <!-- <form> -->
+                <div class="mb-3">
+                    <label class="form-label">User name</label>
+                    <input type="text" class="form-control" id="sname" aria-describedby="emailHelp">
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">ป้อนหมายเลขโทรศัพท์</label>
+                    <input type="tel" class="form-control" id="phone">
+                </div>
+
+                <button type="submit" class="btn btn-success" onclick="click_summit()">Submit</button>
+                <button type="reset" class="btn btn-danger">Reset</button>
+                <!-- </form> -->
+                </p>
+
+                <div class="alert alert-dark text-center" id="result" role="alert">
+
+                </div>
+
+            </div>
+        </div>
+
+        <script>
+            function click_summit() {
+
+                document.getElementById("result").innerHTML =
+                    document.getElementById("sname").value + "\n" +
+                    document.getElementById("phone").value
+
+            }
+        </script>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>

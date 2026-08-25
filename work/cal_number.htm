@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+   <style>
+        div {
+            text-align: center; 
+            margin-top: 20px; 
+            background-color: rgb(59, 103, 216); 
+            padding: 20px;
+            width: 300px;
+            margin-right: auto;
+            margin-left: auto;
+            border-radius: 10px;
+        }
+        input {
+            margin-bottom: 10px;
+        }
+        button {
+            margin: 5px;
+            width: 50px;
+            height: 30px;
+        }
+    </style>
+    
+    <script>
+        let n1 =0
+        let n2 =0
+    </script>
+
+
+</head>
+<body>
+    <div>
+       
+       
+        <p>โปรแกรม บวก ลบ คูณ หาร ตัวเลข</p> 
+        
+        Input Number1 <input type="text" id="num1">
+        <br>
+        Input Number2 <input type="text" id="num2">
+        <br>
+        <button onclick="ClickSummit1()">+</button>
+        <button onclick="ClickSummit2()">-</button>
+        <button onclick="ClickSummit3()">*</button>
+        <button onclick="ClickSummit4()">/</button>
+        <br>
+        <p id="result"></p>
+        
+       
+        
+    </div>
+    <script>
+        function setValue() {
+            n1 = Number(document.getElementById('num1').value)
+            n2 = Number(document.getElementById('num2').value)
+        }
+        function ClickSummit1( ){
+            setValue()
+            document.getElementById("result").innerHTML = n1 + n2
+        }
+        function ClickSummit2( ){
+            setValue()
+            document.getElementById("result").innerHTML = n1 - n2
+        }
+        function ClickSummit3( ){
+           setValue()
+            document.getElementById("result").innerHTML = n1 * n2
+        }
+        function ClickSummit4( ){
+            setValue()
+            document.getElementById("result").innerHTML = n1 / n2
+        }
+    </script>
+    
+
+    
+</body>
+</html>

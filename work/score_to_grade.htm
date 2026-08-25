@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script>
+        let score = 0
+        let grade = 0
+    </script>
+</head>
+<body>
+    <div>
+        <p>โปรแกรมแปลงคะแนนเป็นเกรด  </p>
+        ป้อนคะแนน : <input type="number" id="score" min="0" max="100">
+        <br>
+        <button onclick="clickSubmit()" >Submit</button>
+        <button onclick="clickReset()">Reset</button>
+        <br>
+        <p id="result"></p>
+    </div>
+    <script>
+        function clickSubmit() {
+            if (document.getElementById('score').value ==='') {
+                alert ('กรุณากรอกคะแนน')
+                return
+            }
+            {
+            score = Number(document.getElementById('score').value);
+            if (score > 100 )
+                 {  alert('กรุณาป้อนคะแนนระหว่าง 0-100')
+                 document.getElementById('score').value = ''
+                 document.getElementById('result').innerHTML = ''
+                 return
+        }
+            else if (score >= 80 ) {
+                
+                grade = 4
+            }
+           else if (score >= 70){
+                grade = 3
+            }
+           else if (score >= 60){
+                grade = 2
+            }
+           else if (score>=50){
+                grade = 1
+            }
+           else if (score >= 0){
+                grade = 0
+            }
+            else {
+                alert('กรุณาป้อนคะแนนระหว่าง 0-100')
+                document.getElementById('score').value = ''
+                 document.getElementById('result').innerHTML = ''
+                 return
+
+            }
+            document.getElementById('result').innerHTML = 'เกรดของคุณคือ:' + grade
+        }
+    }
+    // ฟั่งชั่น รีเซ็ตค่า
+    function clickReset() {
+        score = 0
+        grade = 0
+        document.getElementById('score').value = ''
+        document.getElementById('result').innerHTML =''
+    }
+    </script>
+</body>
+</html>
